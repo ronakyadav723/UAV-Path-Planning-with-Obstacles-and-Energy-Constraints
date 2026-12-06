@@ -1,8 +1,8 @@
 # UAV Path Planning with Obstacles and Energy Constraints
 
-This project compares energy-aware A*, a route-and-speed MILP, and QP path smoothing in a 3D obstacle environment.
+This project compares energy-aware A*, a route-and-speed MILP, and QP path smoothing in a 3D obstacle environment for a point UAV with various wind ,obstacle and energy constraints.
 
-## Run on Windows
+## Run on Windows  
 
 Use Python 3.12 or 3.13 from python.org. During installation, select **Add Python to PATH**. If Python is already installed, check it with `python --version`.
 
@@ -74,3 +74,4 @@ The corrections use the actual A* speed choices during validation, measure QP ti
 A* and MILP can return equal minimum energy because both use the same graph and energy costs. Their lines can overlap. Smoothing minimises waypoint roughness, not flight energy; energy is recalculated afterwards. The smoothness score is the mean squared second waypoint difference, in m^2. Planning time excludes common preprocessing and validation.
 
 Results are calculated when the program runs. They may differ from earlier report values or other map versions; use the displayed values for the report. This is a geometric simulation with a simplified energy model, not a flight-dynamics simulator.
+
